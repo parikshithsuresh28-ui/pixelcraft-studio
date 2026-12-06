@@ -44,7 +44,10 @@ label{font-size:14px;color:#dce6f3}
 button{border:0;cursor:pointer;font:inherit}
 .contact{text-align:center;background:#101e33}
 .contact p{color:#bdcada;margin:8px}
-footer{text-align:center;padding:25px;color:#9eafc2;font-size:13px}
+.payment-card{max-width:650px;margin:auto;background:#14243a;border:1px solid #263b55;padding:28px;border-radius:14px;text-align:center}
+.payment-card img{display:block;width:min(100%,290px);height:auto;margin:20px auto;border-radius:10px;background:#fff;padding:8px}
+.upi-id{display:inline-block;padding:10px 15px;background:#0b1424;border:1px solid #344b66;border-radius:8px;color:#fff;font-weight:bold;margin:8px}
+.notice{font-size:13px;color:#aebed0;margin-top:14px}
 @media(max-width:600px){
 header{justify-content:center;text-align:center}
 nav{justify-content:center;gap:13px}
@@ -63,6 +66,7 @@ section{padding:55px 6%}
     <a href="#services">Services</a>
     <a href="#portfolio">Portfolio</a>
     <a href="#pricing">Pricing</a>
+    <a href="#payment">Payment</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -78,7 +82,6 @@ section{padding:55px 6%}
 <section id="services">
   <h2 class="section-title">Our Services</h2>
   <p class="section-sub">Presentation design to make your ideas look professional.</p>
-
   <div class="cards">
     <div class="card">
       <h3>Student Presentations</h3>
@@ -102,7 +105,6 @@ section{padding:55px 6%}
 <section id="portfolio">
   <h2 class="section-title">Our Portfolio</h2>
   <p class="section-sub">Explore our presentation design samples.</p>
-
   <div class="portfolio-card">
     <div class="symbol">📊</div>
     <h3>Pritilata Waddedar Presentation</h3>
@@ -115,7 +117,6 @@ section{padding:55px 6%}
 <section id="pricing">
   <h2 class="section-title">Our Pricing</h2>
   <p class="section-sub">Introductory prices. Final quotes depend on requirements and complexity.</p>
-
   <div class="cards">
     <div class="card">
       <h3>Starter</h3>
@@ -141,12 +142,41 @@ section{padding:55px 6%}
 <section id="process">
   <h2 class="section-title">How It Works</h2>
   <p class="section-sub">A simple process from enquiry to delivery.</p>
-
   <div class="steps">
     <div class="step"><strong>01 — Share your requirements</strong><br>Tell us your topic, slide count and deadline.</div>
     <div class="step"><strong>02 — Get a quote</strong><br>We discuss the price and delivery schedule.</div>
     <div class="step"><strong>03 — Design</strong><br>We prepare your presentation.</div>
-    <div class="step"><strong>04 — Final delivery</strong><br>Receive the agreed presentation files.</div>
+    <div class="step"><strong>04 — Payment and delivery</strong><br>Pay the agreed amount. After verifying payment, we deliver your files.</div>
+  </div>
+</section>
+
+<!-- PAYMENT SECTION -->
+<section id="payment">
+  <h2 class="section-title">Pay via UPI</h2>
+  <p class="section-sub">Confirm your order and final price with us before paying.</p>
+
+  <div class="payment-card">
+    <h3 style="color:#42d6ce">PixelCraft Studio Payment</h3>
+    <p>Scan this QR code using a UPI app.</p>
+
+    <img src="fampay-qr.jpg"
+         alt="PixelCraft Studio UPI payment QR code">
+
+    <div class="upi-id">9740941519@fam</div>
+
+    <p>UPI ID: <strong>9740941519@fam</strong></p>
+
+    <p>After payment, send your payment confirmation on WhatsApp.</p>
+
+    <a class="btn"
+       href="https://wa.me/919180278849?text=Hello%20PixelCraft%20Studio%2C%20I%20have%20made%20the%20UPI%20payment.%20Please%20confirm%20my%20order."
+       target="_blank" rel="noopener">
+       Send Payment Confirmation
+    </a>
+
+    <p class="notice">
+      Payments are verified manually. Your order is confirmed only after we verify receipt of the money. Never share your UPI PIN or OTP.
+    </p>
   </div>
 </section>
 
