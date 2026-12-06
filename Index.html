@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PixelCraft Studio | Presentation Design</title>
+<style>
+:root{--navy:#101827;--blue:#2563eb;--cyan:#69d6ff;--ink:#172033;--muted:#64748b;--pale:#f1f6fd}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+header{background:var(--navy);color:#fff;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:1px;font-size:21px}.brand span{color:var(--cyan)}
+nav a{color:#e7eef8;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{background:linear-gradient(125deg,#101827,#173b70);color:white;padding:85px 7% 78px}
+.hero small{color:var(--cyan);font-weight:bold;letter-spacing:2px}.hero h1{font-size:clamp(36px,6vw,60px);line-height:1.08;max-width:780px;margin:16px 0}.hero p{max-width:650px;color:#d9e6f7;font-size:18px}
+.btn{display:inline-block;background:var(--cyan);color:#10213b;padding:13px 21px;border-radius:9px;text-decoration:none;font-weight:bold;margin-top:16px}
+section{padding:60px 7%}.section-title{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--pale);padding:23px;border-radius:15px;border:1px solid #e1eaf5}
+.card h3{margin:5px 0 8px}.icon{font-size:27px}
+.price{font-size:26px;color:var(--blue);font-weight:800}.note{font-size:13px;color:var(--muted)}
+.samples{background:#f8fafc}.sample{min-height:170px;border-radius:14px;padding:22px;color:white;background:linear-gradient(135deg,#12305b,#2563eb);display:flex;flex-direction:column;justify-content:flex-end}
+.sample:nth-child(2){background:linear-gradient(135deg,#101827,#28627a)}.sample:nth-child(3){background:linear-gradient(135deg,#26364d,#637fa7)}
+.sample strong{font-size:21px}.steps{counter-reset:step}.step{padding:14px 0;border-bottom:1px solid #e5eaf1}.step:before{counter-increment:step;content:counter(step,decimal-leading-zero);color:var(--blue);font-weight:bold;margin-right:14px}
+.contact{background:var(--navy);color:white}.contact .sub{color:#cbd5e1}
+footer{padding:22px 7%;background:#0a1220;color:#b9c6d8;font-size:13px}
+@media(max-width:600px){nav a{margin-left:0;margin-right:12px}.hero{padding-top:60px}section{padding:45px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">PIXEL<span>CRAFT</span> STUDIO</div>
+  <nav><a href="#services">Services</a><a href="#portfolio">Samples</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
+</header>
+<div class="hero">
+  <small>PRESENTATION DESIGN STUDIO</small>
+  <h1>Ideas into impactful presentations.</h1>
+  <p>Professional, modern and easy-to-follow PowerPoint presentations for student projects, seminars, businesses and more.</p>
+  <a class="btn" href="#contact">Request a quote</a>
+</div>
+<section id="services">
+  <h2 class="section-title">What we design</h2><p class="sub">Presentation support for different audiences and goals.</p>
+  <div class="grid">
+    <div class="card"><div class="icon">🎓</div><h3>Education</h3><p>Project presentations, seminars, class lessons and research summaries.</p></div>
+    <div class="card"><div class="icon">💼</div><h3>Business</h3><p>Company profiles, proposals, product showcases and pitch decks.</p></div>
+    <div class="card"><div class="icon">🎤</div><h3>Events & training</h3><p>Workshop decks, event agendas, training slides and reports.</p></div>
+  </div>
+</section>
+<section class="samples" id="portfolio">
+  <h2 class="section-title">Portfolio concepts</h2><p class="sub">A few presentation styles we can create. Replace these with finished examples as your portfolio grows.</p>
+  <div class="grid">
+    <div class="sample"><strong>Renewable Energy</strong><span>Education presentation concept</span></div>
+    <div class="sample"><strong>Business Overview</strong><span>Company presentation concept</span></div>
+    <div class="sample"><strong>Innovation Day</strong><span>Event presentation concept</span></div>
+  </div>
+</section>
+<section id="pricing">
+  <h2 class="section-title">Starting price guide</h2><p class="sub">Final quotes depend on content, complexity, slide count and deadline.</p>
+  <div class="grid">
+    <div class="card"><h3>Starter</h3><div class="price">₹199–₹299</div><p>5–7 slides · Clean layout · Basic formatting</p></div>
+    <div class="card"><h3>Standard</h3><div class="price">₹399–₹699</div><p>8–12 slides · Custom layouts · Visual elements</p></div>
+    <div class="card"><h3>Premium</h3><div class="price">₹799–₹1,499</div><p>13–20 slides · More detailed visual storytelling</p></div>
+  </div>
+  <p class="note">Illustrative introductory prices, not a fixed quote. Confirm scope and revision limits before accepting an order.</p>
+</section>
+<section>
+  <h2 class="section-title">How it works</h2><p class="sub">A simple and transparent process.</p>
+  <div class="step">Send your topic, content, slide count and deadline.</div>
+  <div class="step">Receive a quote and confirm the project scope.</div>
+  <div class="step">Review a preview and request the agreed revision.</div>
+  <div class="step">Receive the final editable PPTX and PDF files.</div>
+</section>
+<section class="contact" id="contact">
+  <h2 class="section-title">Let's plan your presentation.</h2>
+  <p class="sub">Message us with your topic, number of slides and deadline to request a quote.</p>
+  <p><strong>Email:</strong> [ADD YOUR BUSINESS EMAIL]</p>
+  <p><strong>WhatsApp:</strong> [ADD YOUR BUSINESS NUMBER]</p>
+  <p class="note" style="color:#cbd5e1">Replace the contact placeholders before publishing this page.</p>
+</section>
+<footer>© PixelCraft Studio · Ideas into impactful presentations.</footer>
+</body></html>
