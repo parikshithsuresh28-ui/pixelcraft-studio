@@ -23,6 +23,12 @@ section{padding:60px 7%}.section-title{font-size:30px;margin:0 0 8px}.sub{color:
 .sample strong{font-size:21px}.steps{counter-reset:step}.step{padding:14px 0;border-bottom:1px solid #e5eaf1}.step:before{counter-increment:step;content:counter(step,decimal-leading-zero);color:var(--blue);font-weight:bold;margin-right:14px}
 .contact{background:var(--navy);color:white}.contact .sub{color:#cbd5e1}
 footer{padding:22px 7%;background:#0a1220;color:#b9c6d8;font-size:13px}
+.enquiry-form{max-width:650px;display:grid;gap:10px;margin:24px 0 30px;padding:24px;background:#17243a;border:1px solid #33445e;border-radius:15px}
+.enquiry-form label{font-weight:700;color:#e7eef8;margin-top:5px}
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea{width:100%;padding:12px 13px;border:1px solid #64748b;border-radius:8px;background:#fff;color:#172033;font:inherit}
+.enquiry-form input:focus,.enquiry-form select:focus,.enquiry-form textarea:focus{outline:2px solid var(--cyan);outline-offset:1px}
+.enquiry-form .btn{border:0;cursor:pointer;justify-self:start;font:inherit}
+
 @media(max-width:600px){nav a{margin-left:0;margin-right:12px}.hero{padding-top:60px}section{padding:45px 6%}}
 </style>
 </head>
@@ -71,10 +77,41 @@ footer{padding:22px 7%;background:#0a1220;color:#b9c6d8;font-size:13px}
 </section>
 <section class="contact" id="contact">
   <h2 class="section-title">Let's plan your presentation.</h2>
-  <p class="sub">Message us with your topic, number of slides and deadline to request a quote.</p>
-  <p><strong>Email:</strong> [ADD YOUR BUSINESS EMAIL]</p>
-  <p><strong>WhatsApp:</strong> [ADD YOUR BUSINESS NUMBER]</p>
-  <p class="note" style="color:#cbd5e1">Replace the contact placeholders before publishing this page.</p>
+  <p class="sub">Tell us what you need. We'll review your request and get back to you with a quote.</p>
+  <form class="enquiry-form" action="https://formsubmit.co/parikshithsuresh28@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New PixelCraft Studio presentation enquiry">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="true">
+    <label for="customer-name">Your name</label>
+    <input id="customer-name" name="name" type="text" placeholder="Enter your name" required>
+    <label for="customer-email">Email address</label>
+    <input id="customer-email" name="email" type="email" placeholder="you@example.com" required>
+    <label for="presentation-topic">Presentation topic</label>
+    <input id="presentation-topic" name="topic" type="text" placeholder="What is your presentation about?" required>
+    <label for="slide-count">Number of slides</label>
+    <select id="slide-count" name="slide_count" required>
+      <option value="">Choose slide count</option>
+      <option>5–7 slides</option>
+      <option>8–12 slides</option>
+      <option>13–20 slides</option>
+      <option>More than 20 slides</option>
+      <option>Not sure yet</option>
+    </select>
+    <label for="deadline">Required deadline</label>
+    <input id="deadline" name="deadline" type="date" required>
+    <label for="requirements">Additional requirements (optional)</label>
+    <textarea id="requirements" name="requirements" rows="4" placeholder="Describe your design preferences or other details"></textarea>
+    <button class="btn" type="submit">Send enquiry</button>
+  </form>
+  <div class="contact-links" style="display:flex;flex-wrap:wrap;gap:12px;margin:18px 0">
+    <a class="btn" href="mailto:parikshithsuresh28@gmail.com">Email PixelCraft Studio</a>
+    <a class="btn" href="https://wa.me/919180278849?text=Hello%20PixelCraft%20Studio%2C%20I%20would%20like%20a%20presentation%20design%20quote." target="_blank" rel="noopener">Chat on WhatsApp</a>
+    <a class="btn" href="https://www.instagram.com/pixelcraftstudio11?lqvp=MW52YXlxejFwMTNzbA==" target="_blank" rel="noopener">Instagram</a>
+  </div>
+  <p><strong>Email:</strong> <a style="color:#69d6ff" href="mailto:parikshithsuresh28@gmail.com">parikshithsuresh28@gmail.com</a></p>
+  <p><strong>WhatsApp:</strong> <a style="color:#69d6ff" href="https://wa.me/919180278849" target="_blank" rel="noopener">+91 9180278849</a></p>
+  <p><strong>Instagram:</strong> <a style="color:#69d6ff" href="https://www.instagram.com/pixelcraftstudio11?lqvp=MW52YXlxejFwMTNzbA==" target="_blank" rel="noopener">@pixelcraftstudio11</a></p>
+  <p class="note" style="color:#cbd5e1">Enquiry form powered by FormSubmit. The first submission may require email activation before enquiries are delivered.</p>
 </section>
 <footer>© PixelCraft Studio · Ideas into impactful presentations.</footer>
 </body></html>
