@@ -1,117 +1,206 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PixelCraft Studio | Presentation Design</title>
-<style>
-:root{--navy:#101827;--blue:#2563eb;--cyan:#69d6ff;--ink:#172033;--muted:#64748b;--pale:#f1f6fd}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
-header{background:var(--navy);color:#fff;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-.brand{font-weight:800;letter-spacing:1px;font-size:21px}.brand span{color:var(--cyan)}
-nav a{color:#e7eef8;text-decoration:none;margin-left:18px;font-size:14px}
-.hero{background:linear-gradient(125deg,#101827,#173b70);color:white;padding:85px 7% 78px}
-.hero small{color:var(--cyan);font-weight:bold;letter-spacing:2px}.hero h1{font-size:clamp(36px,6vw,60px);line-height:1.08;max-width:780px;margin:16px 0}.hero p{max-width:650px;color:#d9e6f7;font-size:18px}
-.btn{display:inline-block;background:var(--cyan);color:#10213b;padding:13px 21px;border-radius:9px;text-decoration:none;font-weight:bold;margin-top:16px}
-section{padding:60px 7%}.section-title{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:var(--pale);padding:23px;border-radius:15px;border:1px solid #e1eaf5}
-.card h3{margin:5px 0 8px}.icon{font-size:27px}
-.price{font-size:26px;color:var(--blue);font-weight:800}.note{font-size:13px;color:var(--muted)}
-.samples{background:#f8fafc}.sample{min-height:170px;border-radius:14px;padding:22px;color:white;background:linear-gradient(135deg,#12305b,#2563eb);display:flex;flex-direction:column;justify-content:flex-end}
-.sample:nth-child(2){background:linear-gradient(135deg,#101827,#28627a)}.sample:nth-child(3){background:linear-gradient(135deg,#26364d,#637fa7)}
-.sample strong{font-size:21px}.steps{counter-reset:step}.step{padding:14px 0;border-bottom:1px solid #e5eaf1}.step:before{counter-increment:step;content:counter(step,decimal-leading-zero);color:var(--blue);font-weight:bold;margin-right:14px}
-.contact{background:var(--navy);color:white}.contact .sub{color:#cbd5e1}
-footer{padding:22px 7%;background:#0a1220;color:#b9c6d8;font-size:13px}
-.enquiry-form{max-width:650px;display:grid;gap:10px;margin:24px 0 30px;padding:24px;background:#17243a;border:1px solid #33445e;border-radius:15px}
-.enquiry-form label{font-weight:700;color:#e7eef8;margin-top:5px}
-.enquiry-form input,.enquiry-form select,.enquiry-form textarea{width:100%;padding:12px 13px;border:1px solid #64748b;border-radius:8px;background:#fff;color:#172033;font:inherit}
-.enquiry-form input:focus,.enquiry-form select:focus,.enquiry-form textarea:focus{outline:2px solid var(--cyan);outline-offset:1px}
-.enquiry-form .btn{border:0;cursor:pointer;justify-self:start;font:inherit}
+<meta name="description" content="Professional PowerPoint presentation design for students and businesses.">
 
-@media(max-width:600px){nav a{margin-left:0;margin-right:12px}.hero{padding-top:60px}section{padding:45px 6%}}
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#0b1424;color:#f5f7fb;line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{background:#101e33;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:bold;color:#42d6ce}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{font-size:14px;color:#dce6f3}
+nav a:hover{color:#42d6ce}
+.hero{text-align:center;padding:100px 20px 85px;background:linear-gradient(135deg,#122b48,#0b1424)}
+.tag{color:#42d6ce;font-weight:bold;letter-spacing:2px;font-size:13px}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.15;margin:20px auto;max-width:850px}
+.hero p{max-width:650px;margin:0 auto 28px;color:#c5d1df}
+.btn{display:inline-block;background:#35c9c1;color:#071522;padding:13px 23px;border-radius:8px;font-weight:bold;margin:6px}
+.btn.secondary{background:transparent;color:#42d6ce;border:1px solid #42d6ce}
+section{padding:70px 7%}
+.section-title{text-align:center;font-size:32px;margin-bottom:12px}
+.section-sub{text-align:center;color:#aebed0;margin:0 auto 35px;max-width:650px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#14243a;border:1px solid #263b55;padding:25px;border-radius:14px}
+.card h3{color:#42d6ce;margin-bottom:10px}
+.card p{color:#bdcada;font-size:14px}
+.price{font-size:25px;font-weight:bold;margin:12px 0;color:#fff}
+.portfolio-card{background:#14243a;border:1px solid #263b55;border-radius:14px;padding:28px;text-align:center;max-width:650px;margin:auto}
+.portfolio-card .symbol{font-size:42px;margin-bottom:12px}
+.portfolio-card h3{color:#42d6ce;margin-bottom:8px}
+.portfolio-card p{color:#bdcada;margin-bottom:15px}
+.steps{max-width:800px;margin:auto}
+.step{padding:17px 20px;margin:12px 0;background:#14243a;border-radius:10px;border-left:4px solid #35c9c1}
+form{max-width:650px;margin:auto;background:#14243a;padding:25px;border-radius:14px}
+input,select,textarea{width:100%;padding:13px;margin:8px 0 15px;background:#0b1424;border:1px solid #344b66;border-radius:7px;color:white;font:inherit}
+textarea{min-height:110px}
+label{font-size:14px;color:#dce6f3}
+button{border:0;cursor:pointer;font:inherit}
+.contact{text-align:center;background:#101e33}
+.contact p{color:#bdcada;margin:8px}
+footer{text-align:center;padding:25px;color:#9eafc2;font-size:13px}
+@media(max-width:600px){
+header{justify-content:center;text-align:center}
+nav{justify-content:center;gap:13px}
+.hero{padding:75px 18px}
+section{padding:55px 6%}
+}
 </style>
 </head>
+
 <body>
+
 <header>
-  <div class="brand">PIXEL<span>CRAFT</span> STUDIO</div>
-  <nav><a href="#services">Services</a><a href="#portfolio">Samples</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
+  <div class="logo">PixelCraft Studio</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
-<div class="hero">
-  <small>PRESENTATION DESIGN STUDIO</small>
-  <h1>Ideas into impactful presentations.</h1>
-  <p>Professional, modern and easy-to-follow PowerPoint presentations for student projects, seminars, businesses and more.</p>
-  <a class="btn" href="#contact">Request a quote</a>
-</div>
+
+<section class="hero" id="home">
+  <div class="tag">CREATIVE PRESENTATION DESIGN</div>
+  <h1>Present Your Ideas With Impact.</h1>
+  <p>We design attractive, clear and professional PowerPoint presentations for students, businesses and organisations.</p>
+  <a class="btn" href="#contact">Get a Quote</a>
+  <a class="btn secondary" href="#portfolio">View Portfolio</a>
+</section>
+
 <section id="services">
-  <h2 class="section-title">What we design</h2><p class="sub">Presentation support for different audiences and goals.</p>
-  <div class="grid">
-    <div class="card"><div class="icon">🎓</div><h3>Education</h3><p>Project presentations, seminars, class lessons and research summaries.</p></div>
-    <div class="card"><div class="icon">💼</div><h3>Business</h3><p>Company profiles, proposals, product showcases and pitch decks.</p></div>
-    <div class="card"><div class="icon">🎤</div><h3>Events & training</h3><p>Workshop decks, event agendas, training slides and reports.</p></div>
+  <h2 class="section-title">Our Services</h2>
+  <p class="section-sub">Presentation design to make your ideas look professional.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Student Presentations</h3>
+      <p>School projects, college assignments, seminars and academic presentations.</p>
+    </div>
+    <div class="card">
+      <h3>Business Presentations</h3>
+      <p>Company profiles, business proposals and professional presentations.</p>
+    </div>
+    <div class="card">
+      <h3>Creative Slides</h3>
+      <p>Modern layouts, attractive graphics and clear visual storytelling.</p>
+    </div>
+    <div class="card">
+      <h3>Presentation Redesign</h3>
+      <p>Improve the appearance and readability of your existing slides.</p>
+    </div>
   </div>
 </section>
-<section class="samples" id="portfolio">
-  <h2 class="section-title">Portfolio concepts</h2><p class="sub">A few presentation styles we can create. Replace these with finished examples as your portfolio grows.</p>
-  <div class="grid">
-    <div class="sample"><strong>Renewable Energy</strong><span>Education presentation concept</span></div>
-    <div class="sample"><strong>Business Overview</strong><span>Company presentation concept</span></div>
-    <div class="sample"><strong>Innovation Day</strong><span>Event presentation concept</span></div>
+
+<section id="portfolio">
+  <h2 class="section-title">Our Portfolio</h2>
+  <p class="section-sub">Explore our presentation design samples.</p>
+
+  <div class="portfolio-card">
+    <div class="symbol">📊</div>
+    <h3>Pritilata Waddedar Presentation</h3>
+    <p>A five-slide educational presentation sample created for our portfolio.</p>
+    <a class="btn" href="Pritilata_Waddedar_5_slides.pdf" target="_blank" rel="noopener">View PDF</a>
+    <a class="btn secondary" href="portfolio.html">View Portfolio Page</a>
   </div>
 </section>
+
 <section id="pricing">
-  <h2 class="section-title">Starting price guide</h2><p class="sub">Final quotes depend on content, complexity, slide count and deadline.</p>
-  <div class="grid">
-    <div class="card"><h3>Starter</h3><div class="price">₹199–₹299</div><p>5–7 slides · Clean layout · Basic formatting</p></div>
-    <div class="card"><h3>Standard</h3><div class="price">₹399–₹699</div><p>8–12 slides · Custom layouts · Visual elements</p></div>
-    <div class="card"><h3>Premium</h3><div class="price">₹799–₹1,499</div><p>13–20 slides · More detailed visual storytelling</p></div>
+  <h2 class="section-title">Our Pricing</h2>
+  <p class="section-sub">Introductory prices. Final quotes depend on requirements and complexity.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Starter</h3>
+      <div class="price">₹199–₹299</div>
+      <p>5–7 slides</p>
+      <p>Simple, clean presentation design.</p>
+    </div>
+    <div class="card">
+      <h3>Standard</h3>
+      <div class="price">₹399–₹699</div>
+      <p>8–12 slides</p>
+      <p>Professional layouts and visual design.</p>
+    </div>
+    <div class="card">
+      <h3>Premium</h3>
+      <div class="price">₹799–₹1,499</div>
+      <p>13–20 slides</p>
+      <p>Detailed presentation design and formatting.</p>
+    </div>
   </div>
-  <p class="note">Illustrative introductory prices, not a fixed quote. Confirm scope and revision limits before accepting an order.</p>
 </section>
-<section>
-  <h2 class="section-title">How it works</h2><p class="sub">A simple and transparent process.</p>
-  <div class="step">Send your topic, content, slide count and deadline.</div>
-  <div class="step">Receive a quote and confirm the project scope.</div>
-  <div class="step">Review a preview and request the agreed revision.</div>
-  <div class="step">Receive the final editable PPTX and PDF files.</div>
+
+<section id="process">
+  <h2 class="section-title">How It Works</h2>
+  <p class="section-sub">A simple process from enquiry to delivery.</p>
+
+  <div class="steps">
+    <div class="step"><strong>01 — Share your requirements</strong><br>Tell us your topic, slide count and deadline.</div>
+    <div class="step"><strong>02 — Get a quote</strong><br>We discuss the price and delivery schedule.</div>
+    <div class="step"><strong>03 — Design</strong><br>We prepare your presentation.</div>
+    <div class="step"><strong>04 — Final delivery</strong><br>Receive the agreed presentation files.</div>
+  </div>
 </section>
-<section class="contact" id="contact">
-  <h2 class="section-title">Let's plan your presentation.</h2>
-  <p class="sub">Tell us what you need. We'll review your request and get back to you with a quote.</p>
-  <form class="enquiry-form" action="https://formsubmit.co/parikshithsuresh28@gmail.com" method="POST">
-    <input type="hidden" name="_subject" value="New PixelCraft Studio presentation enquiry">
-    <input type="hidden" name="_template" value="table">
+
+<section id="contact">
+  <h2 class="section-title">Request a Quote</h2>
+  <p class="section-sub">Tell us about your presentation project.</p>
+
+  <form action="https://formsubmit.co/parikshithsuresh28@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New PixelCraft Studio Enquiry">
     <input type="hidden" name="_captcha" value="true">
-    <label for="customer-name">Your name</label>
-    <input id="customer-name" name="name" type="text" placeholder="Enter your name" required>
-    <label for="customer-email">Email address</label>
-    <input id="customer-email" name="email" type="email" placeholder="you@example.com" required>
-    <label for="presentation-topic">Presentation topic</label>
-    <input id="presentation-topic" name="topic" type="text" placeholder="What is your presentation about?" required>
-    <label for="slide-count">Number of slides</label>
-    <select id="slide-count" name="slide_count" required>
-      <option value="">Choose slide count</option>
+
+    <label>Your Name</label>
+    <input type="text" name="Name" placeholder="Enter your name" required>
+
+    <label>Your Email</label>
+    <input type="email" name="Email" placeholder="Enter your email" required>
+
+    <label>Presentation Topic</label>
+    <input type="text" name="Topic" placeholder="Enter presentation topic" required>
+
+    <label>Number of Slides</label>
+    <select name="Slide Count" required>
+      <option value="">Select slide count</option>
       <option>5–7 slides</option>
       <option>8–12 slides</option>
       <option>13–20 slides</option>
       <option>More than 20 slides</option>
-      <option>Not sure yet</option>
     </select>
-    <label for="deadline">Required deadline</label>
-    <input id="deadline" name="deadline" type="date" required>
-    <label for="requirements">Additional requirements (optional)</label>
-    <textarea id="requirements" name="requirements" rows="4" placeholder="Describe your design preferences or other details"></textarea>
-    <button class="btn" type="submit">Send enquiry</button>
+
+    <label>Deadline</label>
+    <input type="text" name="Deadline" placeholder="Your required date">
+
+    <label>Project Requirements</label>
+    <textarea name="Requirements" placeholder="Describe what you need"></textarea>
+
+    <button class="btn" type="submit">Send Enquiry</button>
   </form>
-  <div class="contact-links" style="display:flex;flex-wrap:wrap;gap:12px;margin:18px 0">
-    <a class="btn" href="mailto:parikshithsuresh28@gmail.com">Email PixelCraft Studio</a>
-    <a class="btn" href="https://wa.me/919180278849?text=Hello%20PixelCraft%20Studio%2C%20I%20would%20like%20a%20presentation%20design%20quote." target="_blank" rel="noopener">Chat on WhatsApp</a>
-    <a class="btn" href="https://www.instagram.com/pixelcraftstudio11?lqvp=MW52YXlxejFwMTNzbA==" target="_blank" rel="noopener">Instagram</a>
-  </div>
-  <p><strong>Email:</strong> <a style="color:#69d6ff" href="mailto:parikshithsuresh28@gmail.com">parikshithsuresh28@gmail.com</a></p>
-  <p><strong>WhatsApp:</strong> <a style="color:#69d6ff" href="https://wa.me/919180278849" target="_blank" rel="noopener">+91 9180278849</a></p>
-  <p><strong>Instagram:</strong> <a style="color:#69d6ff" href="https://www.instagram.com/pixelcraftstudio11?lqvp=MW52YXlxejFwMTNzbA==" target="_blank" rel="noopener">@pixelcraftstudio11</a></p>
-  <p class="note" style="color:#cbd5e1">Enquiry form powered by FormSubmit. The first submission may require email activation before enquiries are delivered.</p>
 </section>
-<footer>© PixelCraft Studio · Ideas into impactful presentations.</footer>
-</body></html>
+
+<section class="contact">
+  <h2 class="section-title">Contact PixelCraft Studio</h2>
+  <p>Email: parikshithsuresh28@gmail.com</p>
+  <p>WhatsApp: +91 9180278849</p>
+  <p>Instagram: @pixelcraftstudio11</p>
+
+  <a class="btn" href="https://wa.me/919180278849" target="_blank" rel="noopener">WhatsApp Us</a>
+  <a class="btn secondary" href="https://www.instagram.com/pixelcraftstudio11/" target="_blank" rel="noopener">Instagram</a>
+  <a class="btn secondary" href="mailto:parikshithsuresh28@gmail.com">Email Us</a>
+</section>
+
+<footer>
+  © 2026 PixelCraft Studio. All rights reserved.
+  <p>Creative presentations. Clear communication.</p>
+</footer>
+
+</body>
+</html>
