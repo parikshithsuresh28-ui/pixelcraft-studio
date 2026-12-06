@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>PixelCraft Studio | Presentation Design</title>
 <meta name="description" content="Professional PowerPoint presentation design for students and businesses.">
 
@@ -12,42 +13,91 @@
 html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#0b1424;color:#f5f7fb;line-height:1.6}
 a{text-decoration:none;color:inherit}
-header{background:#101e33;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+
+header{
+background:#101e33;padding:18px 7%;
+display:flex;justify-content:space-between;
+align-items:center;flex-wrap:wrap;gap:15px
+}
 .logo{font-size:23px;font-weight:bold;color:#42d6ce}
 nav{display:flex;gap:20px;flex-wrap:wrap}
 nav a{font-size:14px;color:#dce6f3}
 nav a:hover{color:#42d6ce}
-.hero{text-align:center;padding:100px 20px 85px;background:linear-gradient(135deg,#122b48,#0b1424)}
+
+.hero{
+text-align:center;padding:100px 20px 85px;
+background:linear-gradient(135deg,#122b48,#0b1424)
+}
 .tag{color:#42d6ce;font-weight:bold;letter-spacing:2px;font-size:13px}
 h1{font-size:clamp(36px,6vw,60px);line-height:1.15;margin:20px auto;max-width:850px}
 .hero p{max-width:650px;margin:0 auto 28px;color:#c5d1df}
-.btn{display:inline-block;background:#35c9c1;color:#071522;padding:13px 23px;border-radius:8px;font-weight:bold;margin:6px}
+
+.btn{
+display:inline-block;background:#35c9c1;color:#071522;
+padding:13px 23px;border-radius:8px;font-weight:bold;margin:6px
+}
 .btn.secondary{background:transparent;color:#42d6ce;border:1px solid #42d6ce}
+
 section{padding:70px 7%}
 .section-title{text-align:center;font-size:32px;margin-bottom:12px}
 .section-sub{text-align:center;color:#aebed0;margin:0 auto 35px;max-width:650px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+
+.cards{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px
+}
 .card{background:#14243a;border:1px solid #263b55;padding:25px;border-radius:14px}
 .card h3{color:#42d6ce;margin-bottom:10px}
 .card p{color:#bdcada;font-size:14px}
 .price{font-size:25px;font-weight:bold;margin:12px 0;color:#fff}
-.portfolio-card{background:#14243a;border:1px solid #263b55;border-radius:14px;padding:28px;text-align:center;max-width:650px;margin:auto}
+
+.portfolio-card{
+background:#14243a;border:1px solid #263b55;
+border-radius:14px;padding:28px;text-align:center;
+max-width:650px;margin:auto
+}
 .portfolio-card .symbol{font-size:42px;margin-bottom:12px}
 .portfolio-card h3{color:#42d6ce;margin-bottom:8px}
 .portfolio-card p{color:#bdcada;margin-bottom:15px}
+
 .steps{max-width:800px;margin:auto}
-.step{padding:17px 20px;margin:12px 0;background:#14243a;border-radius:10px;border-left:4px solid #35c9c1}
+.step{
+padding:17px 20px;margin:12px 0;
+background:#14243a;border-radius:10px;
+border-left:4px solid #35c9c1
+}
+
 form{max-width:650px;margin:auto;background:#14243a;padding:25px;border-radius:14px}
-input,select,textarea{width:100%;padding:13px;margin:8px 0 15px;background:#0b1424;border:1px solid #344b66;border-radius:7px;color:white;font:inherit}
+input,select,textarea{
+width:100%;padding:13px;margin:8px 0 15px;
+background:#0b1424;border:1px solid #344b66;
+border-radius:7px;color:white;font:inherit
+}
 textarea{min-height:110px}
 label{font-size:14px;color:#dce6f3}
 button{border:0;cursor:pointer;font:inherit}
+
 .contact{text-align:center;background:#101e33}
 .contact p{color:#bdcada;margin:8px}
-.payment-card{max-width:650px;margin:auto;background:#14243a;border:1px solid #263b55;padding:28px;border-radius:14px;text-align:center}
-.payment-card img{display:block;width:min(100%,290px);height:auto;margin:20px auto;border-radius:10px;background:#fff;padding:8px}
-.upi-id{display:inline-block;padding:10px 15px;background:#0b1424;border:1px solid #344b66;border-radius:8px;color:#fff;font-weight:bold;margin:8px}
+
+.payment-card{
+max-width:650px;margin:auto;background:#14243a;
+border:1px solid #263b55;padding:28px;
+border-radius:14px;text-align:center
+}
+.payment-card img{
+display:block;width:min(100%,290px);height:auto;
+margin:20px auto;border-radius:10px;
+background:#fff;padding:8px
+}
+.upi-id{
+display:inline-block;padding:10px 15px;
+background:#0b1424;border:1px solid #344b66;
+border-radius:8px;color:#fff;font-weight:bold;margin:8px
+}
 .notice{font-size:13px;color:#aebed0;margin-top:14px}
+
+footer{text-align:center;padding:25px;color:#9eafc2;font-size:13px}
+
 @media(max-width:600px){
 header{justify-content:center;text-align:center}
 nav{justify-content:center;gap:13px}
@@ -60,176 +110,218 @@ section{padding:55px 6%}
 <body>
 
 <header>
-  <div class="logo">PixelCraft Studio</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#payment">Payment</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<div class="logo">PixelCraft Studio</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#pricing">Pricing</a>
+<a href="#payment">Payment</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
+<!-- HOME -->
 <section class="hero" id="home">
-  <div class="tag">CREATIVE PRESENTATION DESIGN</div>
-  <h1>Present Your Ideas With Impact.</h1>
-  <p>We design attractive, clear and professional PowerPoint presentations for students, businesses and organisations.</p>
-  <a class="btn" href="#contact">Get a Quote</a>
-  <a class="btn secondary" href="#portfolio">View Portfolio</a>
+<div class="tag">CREATIVE PRESENTATION DESIGN</div>
+<h1>Present Your Ideas With Impact.</h1>
+<p>We design attractive, clear and professional PowerPoint presentations for students, businesses and organisations.</p>
+<a class="btn" href="#contact">Get a Quote</a>
+<a class="btn secondary" href="#portfolio">View Portfolio</a>
 </section>
 
+<!-- SERVICES -->
 <section id="services">
-  <h2 class="section-title">Our Services</h2>
-  <p class="section-sub">Presentation design to make your ideas look professional.</p>
-  <div class="cards">
-    <div class="card">
-      <h3>Student Presentations</h3>
-      <p>School projects, college assignments, seminars and academic presentations.</p>
-    </div>
-    <div class="card">
-      <h3>Business Presentations</h3>
-      <p>Company profiles, business proposals and professional presentations.</p>
-    </div>
-    <div class="card">
-      <h3>Creative Slides</h3>
-      <p>Modern layouts, attractive graphics and clear visual storytelling.</p>
-    </div>
-    <div class="card">
-      <h3>Presentation Redesign</h3>
-      <p>Improve the appearance and readability of your existing slides.</p>
-    </div>
-  </div>
+<h2 class="section-title">Our Services</h2>
+<p class="section-sub">Presentation design to make your ideas look professional.</p>
+
+<div class="cards">
+<div class="card">
+<h3>Student Presentations</h3>
+<p>School projects, college assignments, seminars and academic presentations.</p>
+</div>
+
+<div class="card">
+<h3>Business Presentations</h3>
+<p>Company profiles, business proposals and professional presentations.</p>
+</div>
+
+<div class="card">
+<h3>Creative Slides</h3>
+<p>Modern layouts, attractive graphics and clear visual storytelling.</p>
+</div>
+
+<div class="card">
+<h3>Presentation Redesign</h3>
+<p>Improve the appearance and readability of your existing slides.</p>
+</div>
+</div>
 </section>
 
+<!-- PORTFOLIO -->
 <section id="portfolio">
-  <h2 class="section-title">Our Portfolio</h2>
-  <p class="section-sub">Explore our presentation design samples.</p>
-  <div class="portfolio-card">
-    <div class="symbol">📊</div>
-    <h3>Pritilata Waddedar Presentation</h3>
-    <p>A five-slide educational presentation sample created for our portfolio.</p>
-    <a class="btn" href="Pritilata_Waddedar_5_slides.pdf" target="_blank" rel="noopener">View PDF</a>
-    <a class="btn secondary" href="portfolio.html">View Portfolio Page</a>
-  </div>
+<h2 class="section-title">Our Portfolio</h2>
+<p class="section-sub">Explore our presentation design samples.</p>
+
+<div class="portfolio-card">
+<div class="symbol">📊</div>
+<h3>Pritilata Waddedar Presentation</h3>
+<p>A five-slide educational presentation sample created for our portfolio.</p>
+
+<a class="btn" href="Pritilata_Waddedar_5_slides.pdf" target="_blank" rel="noopener">View PDF</a>
+
+<a class="btn secondary" href="portfolio.html">View Portfolio Page</a>
+</div>
 </section>
 
+<!-- PRICING -->
 <section id="pricing">
-  <h2 class="section-title">Our Pricing</h2>
-  <p class="section-sub">Introductory prices. Final quotes depend on requirements and complexity.</p>
-  <div class="cards">
-    <div class="card">
-      <h3>Starter</h3>
-      <div class="price">₹199–₹299</div>
-      <p>5–7 slides</p>
-      <p>Simple, clean presentation design.</p>
-    </div>
-    <div class="card">
-      <h3>Standard</h3>
-      <div class="price">₹399–₹699</div>
-      <p>8–12 slides</p>
-      <p>Professional layouts and visual design.</p>
-    </div>
-    <div class="card">
-      <h3>Premium</h3>
-      <div class="price">₹799–₹1,499</div>
-      <p>13–20 slides</p>
-      <p>Detailed presentation design and formatting.</p>
-    </div>
-  </div>
+<h2 class="section-title">Our Pricing</h2>
+<p class="section-sub">Introductory prices. Final quotes depend on requirements and complexity.</p>
+
+<div class="cards">
+<div class="card">
+<h3>Starter</h3>
+<div class="price">₹199–₹299</div>
+<p>5–7 slides</p>
+<p>Simple, clean presentation design.</p>
+</div>
+
+<div class="card">
+<h3>Standard</h3>
+<div class="price">₹399–₹699</div>
+<p>8–12 slides</p>
+<p>Professional layouts and visual design.</p>
+</div>
+
+<div class="card">
+<h3>Premium</h3>
+<div class="price">₹799–₹1,499</div>
+<p>13–20 slides</p>
+<p>Detailed presentation design and formatting.</p>
+</div>
+</div>
 </section>
 
+<!-- PROCESS -->
 <section id="process">
-  <h2 class="section-title">How It Works</h2>
-  <p class="section-sub">A simple process from enquiry to delivery.</p>
-  <div class="steps">
-    <div class="step"><strong>01 — Share your requirements</strong><br>Tell us your topic, slide count and deadline.</div>
-    <div class="step"><strong>02 — Get a quote</strong><br>We discuss the price and delivery schedule.</div>
-    <div class="step"><strong>03 — Design</strong><br>We prepare your presentation.</div>
-    <div class="step"><strong>04 — Payment and delivery</strong><br>Pay the agreed amount. After verifying payment, we deliver your files.</div>
-  </div>
+<h2 class="section-title">How It Works</h2>
+<p class="section-sub">A simple process from enquiry to delivery.</p>
+
+<div class="steps">
+<div class="step">
+<strong>01 — Share your requirements</strong><br>
+Tell us your topic, slide count and deadline.
+</div>
+
+<div class="step">
+<strong>02 — Get a quote</strong><br>
+We discuss the price and delivery schedule.
+</div>
+
+<div class="step">
+<strong>03 — Design</strong><br>
+We prepare your presentation.
+</div>
+
+<div class="step">
+<strong>04 — Payment and delivery</strong><br>
+Pay the agreed amount. After verifying payment, we deliver your files.
+</div>
+</div>
 </section>
 
-<!-- PAYMENT SECTION -->
+<!-- PAYMENT -->
 <section id="payment">
-  <h2 class="section-title">Pay via UPI</h2>
-  <p class="section-sub">Confirm your order and final price with us before paying.</p>
+<h2 class="section-title">Pay via UPI</h2>
+<p class="section-sub">Confirm your order and final price with us before paying.</p>
 
-  <div class="payment-card">
-    <h3 style="color:#42d6ce">PixelCraft Studio Payment</h3>
-    <p>Scan this QR code using a UPI app.</p>
+<div class="payment-card">
+<h3 style="color:#42d6ce">PixelCraft Studio Payment</h3>
 
-    <img src="fampay-qr.jpg"
-         alt="PixelCraft Studio UPI payment QR code">
+<p>Scan this QR code using a UPI app.</p>
 
-    <div class="upi-id">9740941519@fam</div>
+<img src="fampay-qr.jpg" alt="FamPay UPI payment QR code">
 
-    <p>UPI ID: <strong>9740941519@fam</strong></p>
+<div class="upi-id">9740941519@fam</div>
 
-    <p>After payment, send your payment confirmation on WhatsApp.</p>
+<p>UPI ID: <strong>9740941519@fam</strong></p>
 
-    <a class="btn"
-       href="https://wa.me/919180278849?text=Hello%20PixelCraft%20Studio%2C%20I%20have%20made%20the%20UPI%20payment.%20Please%20confirm%20my%20order."
-       target="_blank" rel="noopener">
-       Send Payment Confirmation
-    </a>
+<p>After payment, send your payment confirmation on WhatsApp.</p>
 
-    <p class="notice">
-      Payments are verified manually. Your order is confirmed only after we verify receipt of the money. Never share your UPI PIN or OTP.
-    </p>
-  </div>
+<a class="btn"
+href="https://wa.me/919180278849?text=Hello%20PixelCraft%20Studio%2C%20I%20have%20made%20the%20UPI%20payment.%20Please%20confirm%20my%20order."
+target="_blank" rel="noopener">
+Send Payment Confirmation
+</a>
+
+<p class="notice">
+Payments are verified manually. Your order is confirmed only after we verify receipt of the money. Never share your UPI PIN or OTP.
+</p>
+</div>
 </section>
 
+<!-- ENQUIRY FORM -->
 <section id="contact">
-  <h2 class="section-title">Request a Quote</h2>
-  <p class="section-sub">Tell us about your presentation project.</p>
+<h2 class="section-title">Request a Quote</h2>
+<p class="section-sub">Tell us about your presentation project.</p>
 
-  <form action="https://formsubmit.co/parikshithsuresh28@gmail.com" method="POST">
-    <input type="hidden" name="_subject" value="New PixelCraft Studio Enquiry">
-    <input type="hidden" name="_captcha" value="true">
+<form action="https://formsubmit.co/parikshithsuresh28@gmail.com" method="POST">
 
-    <label>Your Name</label>
-    <input type="text" name="Name" placeholder="Enter your name" required>
+<!-- REDIRECT FIX -->
+<input type="hidden" name="_next"
+value="https://parikshithsuresh28-ui.github.io/pixelcraft-studio/">
 
-    <label>Your Email</label>
-    <input type="email" name="Email" placeholder="Enter your email" required>
+<input type="hidden" name="_subject" value="New PixelCraft Studio Enquiry">
+<input type="hidden" name="_captcha" value="true">
 
-    <label>Presentation Topic</label>
-    <input type="text" name="Topic" placeholder="Enter presentation topic" required>
+<label>Your Name</label>
+<input type="text" name="Name" placeholder="Enter your name" required>
 
-    <label>Number of Slides</label>
-    <select name="Slide Count" required>
-      <option value="">Select slide count</option>
-      <option>5–7 slides</option>
-      <option>8–12 slides</option>
-      <option>13–20 slides</option>
-      <option>More than 20 slides</option>
-    </select>
+<label>Your Email</label>
+<input type="email" name="Email" placeholder="Enter your email" required>
 
-    <label>Deadline</label>
-    <input type="text" name="Deadline" placeholder="Your required date">
+<label>Presentation Topic</label>
+<input type="text" name="Topic" placeholder="Enter presentation topic" required>
 
-    <label>Project Requirements</label>
-    <textarea name="Requirements" placeholder="Describe what you need"></textarea>
+<label>Number of Slides</label>
+<select name="Slide Count" required>
+<option value="">Select slide count</option>
+<option>5–7 slides</option>
+<option>8–12 slides</option>
+<option>13–20 slides</option>
+<option>More than 20 slides</option>
+</select>
 
-    <button class="btn" type="submit">Send Enquiry</button>
-  </form>
+<label>Deadline</label>
+<input type="text" name="Deadline" placeholder="Your required date">
+
+<label>Project Requirements</label>
+<textarea name="Requirements" placeholder="Describe what you need"></textarea>
+
+<button class="btn" type="submit">Send Enquiry</button>
+
+</form>
 </section>
 
+<!-- CONTACT -->
 <section class="contact">
-  <h2 class="section-title">Contact PixelCraft Studio</h2>
-  <p>Email: parikshithsuresh28@gmail.com</p>
-  <p>WhatsApp: +91 9180278849</p>
-  <p>Instagram: @pixelcraftstudio11</p>
+<h2 class="section-title">Contact PixelCraft Studio</h2>
 
-  <a class="btn" href="https://wa.me/919180278849" target="_blank" rel="noopener">WhatsApp Us</a>
-  <a class="btn secondary" href="https://www.instagram.com/pixelcraftstudio11/" target="_blank" rel="noopener">Instagram</a>
-  <a class="btn secondary" href="mailto:parikshithsuresh28@gmail.com">Email Us</a>
+<p>Email: parikshithsuresh28@gmail.com</p>
+<p>WhatsApp: +91 9180278849</p>
+<p>Instagram: @pixelcraftstudio11</p>
+
+<a class="btn" href="https://wa.me/919180278849" target="_blank" rel="noopener">WhatsApp Us</a>
+
+<a class="btn secondary" href="https://www.instagram.com/pixelcraftstudio11/" target="_blank" rel="noopener">Instagram</a>
+
+<a class="btn secondary" href="mailto:parikshithsuresh28@gmail.com">Email Us</a>
 </section>
 
 <footer>
-  © 2026 PixelCraft Studio. All rights reserved.
-  <p>Creative presentations. Clear communication.</p>
+© 2026 PixelCraft Studio. All rights reserved.
+<p>Creative presentations. Clear communication.</p>
 </footer>
 
 </body>
