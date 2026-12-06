@@ -1,1 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Custom Logo Design | PixelCraft Studio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0b1020;color:white}
+header{text-align:center;padding:35px 15px;background:#151d35}
+header h1{color:#65d9ff;margin:0}
+.container{max-width:650px;margin:25px auto;padding:25px;background:#151d35;border-radius:16px}
+h2{color:#65d9ff}
+label{display:block;margin:16px 0 7px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #394866;border-radius:8px;background:#0b1020;color:white}
+textarea{min-height:110px;resize:vertical}
+button{width:100%;padding:15px;margin-top:22px;border:0;border-radius:9px;background:#12bde8;color:#06101c;font-weight:bold;font-size:16px;cursor:pointer}
+.preview{margin-top:15px;max-width:100%;border-radius:10px;display:none}
+.note{color:#b9c6dc;font-size:13px;line-height:1.5}
+footer{text-align:center;padding:20px;color:#aab5ca}
+</style>
+</head>
+<body>
 
+<header>
+<h1>PIXELCRAFT STUDIO</h1>
+<p>Bring Your Logo Idea to Life</p>
+</header>
+
+<div class="container">
+<h2>Custom Logo Design Request</h2>
+<p class="note">Tell us what you imagine. We can create logos in any style you request.</p>
+
+<form id="logoForm">
+
+<label>Business / Brand Name *</label>
+<input id="brand" required placeholder="Enter your brand name">
+
+<label>Tagline (optional)</label>
+<input id="tagline" placeholder="Enter your tagline">
+
+<label>Logo Design Style</label>
+<select id="style">
+<option>Custom - Any Style</option>
+<option>Minimalist</option>
+<option>Modern</option>
+<option>Luxury</option>
+<option>3D Logo</option>
+<option>Mascot / Gaming</option>
+<option>Vintage / Retro</option>
+<option>Lettermark</option>
+<option>Abstract</option>
+<option>Emblem</option>
+</select>
+
+<label>Describe Your Logo Idea *</label>
+<textarea id="idea" required placeholder="Describe exactly how you want your logo to look..."></textarea>
+
+<label>Preferred Colours</label>
+<input id="colors" placeholder="Example: Black and gold">
+
+<label>Upload Reference Image (optional)</label>
+<input id="reference" type="file" accept="image/*">
+<img id="preview" class="preview" alt="Reference image preview">
+
+<label>Your Name *</label>
+<input id="customer" required placeholder="Your name">
+
+<label>Your WhatsApp Number *</label>
+<input id="phone" type="tel" required placeholder="Your WhatsApp number">
+
+<button type="submit">Send Logo Request on WhatsApp</button>
+<p class="note">If you upload a reference image, attach it manually in WhatsApp after the chat opens.</p>
+</form>
+</div>
+
+<footer>© PixelCraft Studio | Your Ideas, Our Creativity</footer>
+
+<script>
+const reference = document.getElementById("reference");
+const preview = document.getElementById("preview");
+
+reference.addEventListener("change", function(){
+  const file = this.files[0];
+  if(file){
+    preview.src = URL.createObjectURL(file);
+    preview.style.display = "block";
+  } else {
+    preview.style.display = "none";
+  }
+});
+
+document.getElementById("logoForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const message =
+PIXELCRAFT STUDIO - LOGO REQUEST
+
+Brand Name: ${document.getElementById("brand").value}
+Tagline: ${document.getElementById("tagline").value}
+Style: ${document.getElementById("style").value}
+Logo Idea: ${document.getElementById("idea").value}
+Colours: ${document.getElementById("colors").value}
+Customer Name: ${document.getElementById("customer").value}
+Customer WhatsApp: ${document.getElementById("phone").value}
+Reference Image: ${reference.files.length ? "I will attach it in WhatsApp" : "Not provided"};
+
+  window.open("https://wa.me/919180278849?text=" + encodeURIComponent(message), "_blank");
+});
+</script>
+
+</body>
+</html>
